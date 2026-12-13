@@ -1,15 +1,15 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/light/header-light.svg">
-  <img src="assets/dark/header.svg" width="100%" alt="Felix Wahl - Software Engineer, Applied AI. LLM integration and evaluation, Hamburg">
+  <img src="assets/dark/header.svg" width="100%" alt="Felix Wahl - Software Engineer. System Design & Product Development, Hamburg">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/light/direction-light.svg">
-  <img src="assets/dark/direction.svg" width="100%" alt="Direction - Understanding systems. Building useful software.">
+  <img src="assets/dark/direction.svg" width="100%" alt="Direction - Understanding systems. Building useful software. Exploring end-to-end software development, from system architecture to user interfaces.">
 </picture>
 
 <a href="https://github.com/goldbarth/chartula"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chartula-light.svg"><img src="assets/dark/chartula.svg" width="100%" alt="01 Chartula - grounded release notes from merged PRs"></picture></a>
-<a href="https://github.com/goldbarth/retrieval-regression-harness"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/rrh-light.svg"><img src="assets/dark/rrh.svg" width="50%" alt="02 retrieval-regression-harness - regression tests for RAG systems"></picture></a><a href="https://github.com/goldbarth/chartula-evals"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chartula-evals-light.svg"><img src="assets/dark/chartula-evals.svg" width="50%" alt="03 chartula-evals - measuring quality and cost of Chartula's release notes"></picture></a>
+<a href="https://github.com/goldbarth/countersign"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/countersign-light.svg"><img src="assets/dark/countersign.svg" width="50%" alt="02 countersign - AI suggestions from medical dictations, checked and countersigned by a person"></picture></a><a href="https://github.com/goldbarth/retrieval-regression-harness"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/retrieval-regression-harness-light.svg"><img src="assets/dark/retrieval-regression-harness.svg" width="50%" alt="03 retrieval-regression-harness - regression tests for RAG systems"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/label-archive-light.svg">
@@ -23,7 +23,7 @@
 </picture>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/light/stack-light.svg">
-  <img src="assets/dark/stack.svg" width="100%" alt="Stack: Python, C#, .NET, SQL, LLMs, Docker, GitHub Actions">
+  <img src="assets/dark/stack.svg" width="100%" alt="Stack: C#, .NET, Python, SQL, PostgreSQL, Docker, CI/CD, LLMs">
 </picture>
 
 <a href="https://www.goldbarth.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/blog-light.svg"><img src="assets/dark/blog.svg" width="100%" alt="Field notes - technical decisions, experiments and open questions"></picture></a>
