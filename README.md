@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/light/header-light.svg">
-  <img src="assets/dark/header.svg" width="100%" alt="Felix Wahl - Software Engineer. System Design & Product Development, Hamburg">
+  <img src="assets/dark/header.svg" width="100%" alt="Felix Wahl - Software Engineer. System Design & Product, Hamburg">
 </picture>
 
 <picture>
